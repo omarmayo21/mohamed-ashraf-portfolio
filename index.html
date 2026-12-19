@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Ashraf — Senior Graphic Designer</title>
+<meta name="description" content="Mohamed Ashraf is a senior graphic designer in Cairo. Campaigns, social and identity work for brands across Egypt, Saudi Arabia and Turkey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Noto+Kufi+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ── nav ─────────────────────────────────────────────────── -->
+<nav class="nav">
+  <a class="nav__mark" href="#top">
+    <span class="mark-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="mark-name">Mohamed Ashraf</span>
+  </a>
+  <div class="nav__mid" aria-hidden="true"><span id="sectionLabel">POSTER</span></div>
+  <div class="nav__end">
+    <span class="live"><span class="live__dot"></span>Cairo <span id="clock">--:--:--</span></span>
+    <button class="menu-btn" id="menuOpen" aria-expanded="false" aria-controls="menu">
+      <img class="ico" src="assets/icons/menu.svg" alt="" aria-hidden="true"><span>Menu</span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── menu overlay ────────────────────────────────────────── -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="menu__top">
+    <span class="mark-name">Mohamed Ashraf — معرض الأعمال</span>
+    <button class="menu__close" id="menuClose" aria-label="Close menu"><img class="ico" src="assets/icons/x.svg" alt="" aria-hidden="true"></button>
+  </div>
+  <div class="menu__mid">
+  <div class="menu__list">
+    <a class="menu__link" href="#work"><span>Work</span><em>26 projects</em></a>
+    <a class="menu__link" href="#method"><span>Method</span><em>How it is made</em></a>
+    <a class="menu__link" href="#about"><span>About</span><em>Cairo, EG</em></a>
+    <a class="menu__link" href="#contact"><span>Contact</span><em>Start a project</em></a>
+  </div>
+  <div class="menu__side">
+    <p class="label">[ PORTFOLIO ]</p>
+    <p class="menu__side-line">Campaigns, social sets and identity systems, made in Cairo for brands in Egypt, Saudi Arabia and Turkey.</p>
+    <p class="menu__side-ar" lang="ar" dir="rtl">محمد أشرف — معرض الأعمال</p>
+  </div>
+  </div>
+  <div class="menu__foot">
+    <div class="menu__meta">
+      <a href="mailto:Ashraf.Artworks@gmail.com"><img class="ico" src="assets/icons/mail.svg" alt="" aria-hidden="true">Ashraf.Artworks@gmail.com</a>
+    </div>
+    <div class="menu__meta">
+      <a href="tel:+201013411944"><img class="ico" src="assets/icons/phone.svg" alt="" aria-hidden="true">+2 010 13 411 944</a>
+    </div>
+    <div class="menu__meta">
+      <a href="https://behance.net/Ashraf-Artworks" target="_blank" rel="noopener"><img class="ico" src="assets/icons/behance.svg" alt="" aria-hidden="true">Behance</a>
+    </div>
+    <div class="menu__meta">
+      <a href="https://instagram.com/Ashraf.Artworks" target="_blank" rel="noopener"><img class="ico" src="assets/icons/instagram.svg" alt="" aria-hidden="true">Instagram</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ── poster ─────────────────────────────────────────────── -->
+  <section class="panel hero" data-label="POSTER">
+    <div class="hero__top">
+      <p class="kicker" data-reveal>[ SENIOR GRAPHIC DESIGNER — CAIRO, EG ]</p>
+      <p class="hero__ar" data-reveal lang="ar" dir="rtl">معرض الأعمال</p>
+    </div>
+
+    <div class="hero__band" data-reveal>
+      <span><b>Range</b> Campaigns / Social / Identity</span>
+      <span><b>Markets</b> Egypt / Saudi Arabia / Turkey</span>
+      <span><b>Languages</b> Arabic / English</span>
+      <span><b>Format</b> Print / Out-of-home / Digital</span>
+    </div>
+
+    <div class="hero__body">
+      <div>
+        <p class="hero__note" data-reveal>
+          <b>26 projects, 15 years, five countries.</b> Campaign visuals, social
+          sets and identities for brands across the Gulf and North Africa.
+        </p>
+        <h1 class="hero__title">
+          <span class="line"><span>I make brands</span></span>
+          <span class="line"><span>look <em>clear</em>, bold</span></span>
+          <span class="line"><span>and consistent.</span></span>
+        </h1>
+        <p class="hero__sub" data-reveal>
+          Campaigns, social and identity work for brands across Egypt, Saudi Arabia
+          and Turkey. Fifteen years, 280 projects, one rule: every pixel with a purpose.
+        </p>
+      </div>
+
+      <div class="slider" data-reveal>
+        <div class="slider__viewport">
+          <div class="slider__track" id="sliderTrack"></div>
+        </div>
+        <div class="slider__bar">
+          <div class="slider__btns">
+            <button class="slider__btn" id="sliderNext" aria-label="Next project (Arabic reading order)">
+              <img class="ico" src="assets/icons/arrow-left.svg" alt="" aria-hidden="true">
+            </button>
+            <button class="slider__btn" id="sliderPrev" aria-label="Previous project">
+              <img class="ico" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true">
+            </button>
+          </div>
+          <div class="slider__dots" id="sliderDots"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__strip" data-reveal>
+      <span class="strip__item">[ GRAPHIC DESIGN / ART DIRECTION ]</span>
+      <span class="strip__item">[ CAIRO, EGYPT ]</span>
+      <span class="strip__item strip__item--clock"><span id="clock2">--:--:--</span> LOCAL</span>
+      <span class="strip__item strip__item--scroll">SCROLL <span class="arrow">↓</span></span>
+    </div>
+  </section>
+
+  <!-- ── stats + clients ────────────────────────────────────── -->
+  <section class="panel proof" data-label="CLIENTS">
+    <div class="stats">
+      <div class="stat"><span class="stat__n">+5</span><span class="stat__l">Countries</span></div>
+      <div class="stat"><span class="stat__n">+15</span><span class="stat__l">Years of experience</span></div>
+      <div class="stat"><span class="stat__n">+120</span><span class="stat__l">Clients worked with</span></div>
+      <div class="stat"><span class="stat__n">+280</span><span class="stat__l">Projects completed</span></div>
+    </div>
+    <div class="proof__wrap">
+      <div class="proof__track" id="proofTrack"></div>
+    </div>
+  </section>
+
+  <!-- ── work ───────────────────────────────────────────────── -->
+  <section class="panel work" id="work" data-label="VISUALS">
+    <div class="sec-head">
+      <p class="label" data-reveal>[ SELECTED WORK — 26 PROJECTS ]</p>
+      <h2 class="sec-head__title" data-reveal>Campaigns,<br>social, identity.</h2>
+      <p class="sec-head__note" data-reveal>
+        Three bodies of work, in the order they sit in his deck: campaign visuals,
+        then the social sets, then identity. One image each, the rest kept for the
+        project pages.
+      </p>
+    </div>
+
+    <div class="group" data-label="VISUALS">
+      <p class="group__label">[ VISUALS ]</p>
+      <div class="rows" id="rowsVisuals"></div>
+    </div>
+
+    <div class="group" data-label="SOCIAL MEDIA">
+      <p class="group__label">[ SOCIAL MEDIA ]</p>
+      <div class="rows" id="rowsSocial"></div>
+    </div>
+
+    <div class="group" data-label="IDENTITY">
+      <p class="group__label">[ LOGOS / IDENTITY ]</p>
+      <div class="logos" id="logos"></div>
+    </div>
+  </section>
+
+  <!-- ── method ─────────────────────────────────────────────── -->
+  <section class="panel cap" id="method" data-label="METHOD">
+    <div class="cap__pin">
+      <div class="cap__left">
+        <p class="label">[ METHOD ]</p>
+        <p class="cap__lede" id="capLede">
+          Concept, key visual, then every placement it has to survive: billboard,
+          feed, package, print. One idea, adapted until it still reads at 320 pixels.
+        </p>
+      </div>
+      <div class="cap__right">
+        <div class="cap__col" data-reveal>
+          <p class="label">[ VISUALS ]</p>
+          <ul><li>Key visuals</li><li>Campaign</li><li>Art direction</li><li>Retouch</li><li>Print</li></ul>
+        </div>
+        <div class="cap__col" data-reveal>
+          <p class="label">[ SOCIAL ]</p>
+          <ul><li>Content design</li><li>Monthly sets</li><li>Arabic type</li><li>Motion</li><li>Ads</li></ul>
+        </div>
+        <div class="cap__col" data-reveal>
+          <p class="label">[ IDENTITY ]</p>
+          <ul><li>Logotypes</li><li>Systems</li><li>Guidelines</li><li>Packaging</li><li>Signage</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── about ──────────────────────────────────────────────── -->
+  <section class="panel about" id="about" data-label="ABOUT">
+    <div class="about__text">
+      <p class="label" data-reveal>[ ABOUT ]</p>
+      <p class="about__p" data-reveal>
+        Mohamed Ashraf is a senior graphic designer and art director working out of
+        Cairo. He builds the picture from the idea down: the concept, the key visual,
+        then every format it has to live in.
+      </p>
+      <p class="about__p about__p--small" data-reveal>
+        Fifteen years across real estate, food and beverage, education, retail and
+        healthcare, for clients in Egypt, Saudi Arabia, the UAE, Kuwait and Turkey.
+        Arabic and English, both set properly.
+      </p>
+    </div>
+
+    <div class="about__side">
+      <div class="tile" data-reveal>
+        <img src="assets/work/portrait.jpg" alt="Mohamed Ashraf">
+      </div>
+      <div class="status" data-reveal>
+        <p class="label">[ RIGHT NOW ]</p>
+        <ul>
+          <li>Based — Cairo, EG</li>
+          <li>Experience — 15+ years</li>
+          <li>Clients — 120+</li>
+          <li>Projects — 280+</li>
+          <li>Markets — EG / KSA / UAE / KW / TR</li>
+          <li>Languages — Arabic, English</li>
+          <li>Sectors — Real estate, F&amp;B, education, retail</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── close ──────────────────────────────────────────────── -->
+  <section class="panel close" id="contact" data-label="CONTACT">
+    <div class="close__head">
+      <h2 class="close__title">
+        <span class="line"><span>Brief me</span></span>
+        <span class="line"><span>something.</span></span>
+      </h2>
+      <div class="close__aside">
+        <p class="label">[ GET IN TOUCH ]</p>
+        <p class="close__p">
+          Send the idea, the deadline and the budget. You get a point of view back,
+          not a template.
+        </p>
+        <p class="close__direct">
+          <a href="mailto:Ashraf.Artworks@gmail.com"><img class="ico" src="assets/icons/mail.svg" alt="" aria-hidden="true">Ashraf.Artworks@gmail.com</a>
+          <a href="tel:+201013411944"><img class="ico" src="assets/icons/phone.svg" alt="" aria-hidden="true">+2 010 13 411 944</a>
+        </p>
+        <p class="close__direct">
+          <a href="https://behance.net/Ashraf-Artworks" target="_blank" rel="noopener"><img class="ico" src="assets/icons/behance.svg" alt="" aria-hidden="true">Behance</a>
+          <a href="https://instagram.com/Ashraf.Artworks" target="_blank" rel="noopener"><img class="ico" src="assets/icons/instagram.svg" alt="" aria-hidden="true">Instagram</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="close__tagline">Helping brands look clear, bold and consistent.</p>
+
+    <form class="form" id="form" novalidate>
+      <fieldset class="form__group">
+        <legend class="label">What is it?</legend>
+        <div class="pills" role="radiogroup" aria-label="Project type">
+          <button type="button" class="pill is-on" data-pill="Campaign">Campaign</button>
+          <button type="button" class="pill" data-pill="Social">Social</button>
+          <button type="button" class="pill" data-pill="Identity">Identity</button>
+          <button type="button" class="pill" data-pill="Other">Other</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="form__group">
+        <legend class="label">Rough budget</legend>
+        <div class="pills" role="radiogroup" aria-label="Budget">
+          <button type="button" class="pill" data-pill="Under 50k">Under 50k</button>
+          <button type="button" class="pill" data-pill="50-150k">50-150k</button>
+          <button type="button" class="pill" data-pill="150k+">150k+</button>
+          <button type="button" class="pill" data-pill="Not sure">Not sure</button>
+        </div>
+      </fieldset>
+
+      <div class="form__fields">
+        <label class="field"><span class="label">Name</span><input type="text" name="name" placeholder="Your name" required></label>
+        <label class="field"><span class="label">Email</span><input type="email" name="email" placeholder="you@brand.com" required></label>
+        <label class="field field--wide"><span class="label">The brief</span><input type="text" name="brief" placeholder="One line is enough"></label>
+      </div>
+
+      <button class="submit" type="submit"><span>Send it</span><img class="ico" src="assets/icons/arrow-up-right.svg" alt="" aria-hidden="true"></button>
+      <p class="form__note">Demo form — wire it to his inbox before launch.</p>
+    </form>
+
+    <div class="form__done" id="formDone" hidden>
+      <p class="label">[ SENT ]</p>
+      <p class="form__done-line">You just made my day. I will be in touch.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="panel foot">
+  <div class="foot__brand">
+    <span class="mark-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="foot__name">Mohamed Ashraf</span>
+  </div>
+  <span>[ SENIOR GRAPHIC DESIGNER ]</span>
+  <span class="foot__clock">[ CAIRO, EG · <span id="clock3">--:--:--</span> ]</span>
+  <span class="foot__right">© 2026</span>
+</footer>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<script src="data/work.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
